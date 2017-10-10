@@ -1,4 +1,4 @@
-To install AntsDB, the following requirements must be met
+AntsDB runs on most popular Operating Systems with the following hardware and software requirements:
 
 * 64 bits Windows or Linux 
 * Java 1.8
