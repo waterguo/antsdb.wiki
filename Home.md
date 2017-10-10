@@ -1,4 +1,4 @@
-Welcome to the antsdb wiki!
+AntsDB is a low latency, high concurrency virtual SQL layer for HBase. Unlike the other SQL on Hadoop solutions, AntsDB is aiming at making Hadoop a powerful OLTP database by providing complex transaction management capability, complete locking mechanism, sub millisecond latency and full compatibility with MySQL.
 
 [[System Requirements]]
 
