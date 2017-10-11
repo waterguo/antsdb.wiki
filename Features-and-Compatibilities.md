@@ -1,0 +1,116 @@
+AntsDB is wire compatible with MySQL 5.5/5.6. It uses the same network protocol and SQL syntax. Many MySQL applications can run without any changes. Following open source applications have been tested on AntsDB
+
+* DBeaver: popular Java based front-end 
+* Squirrel SQL: popular Java based front-end 
+* MySQL Workbench: official mangement console for MySQL
+* MySQL command line : official command line for MySQL
+* SonarQube: popular open source code quality control software
+* phpMyAdmin: popular web based management console for MySQL
+* Mediawiki: popular content management software used by Wikipedia
+
+The following section is the detailed list of MySQL features supported by AntsDB
+
+### DDL
+
+* CREATE TABLE
+* DROP TABLE
+* TRUNCTE TABLE
+* CREATE DATABASE
+* DROP DATABASE
+* ALTER TABLE
+* CREATE INDEX
+* DROP INDEX
+
+### DML
+
+* INSERT
+* UPDATE
+* DELETE
+* SELECT
+* COMMIT
+* ROLLBACK
+* LOCK TABLE
+* UNLOCK TABLES
+* LOAD DATA INFILE
+
+### Misc. Statements
+
+* SET
+* SHOW CHARSET
+* SHOW COLLATION
+* SHOW COLUMNS
+* SHOW DATABASES
+* SHOW ENGINES
+* SHOW INDEX
+* SHOW TABLES
+* SHOW VARIABLES
+* USE
+
+### Constraints
+
+* Unique index
+* Non-unique index
+* Full text index
+* Foreign key (partial support)
+
+### Other MySQL features
+
+* Table lock
+* Row lock
+* Read committed isolation
+* Auto commit
+* Manual commit/rollback
+* ACID
+* Inner join
+* Outer join
+
+### Functions
+
+* abs
+* adddate
+* concat
+* curdate
+* current_user
+* connection_id
+* database
+* date_add
+* date_format
+* date_sub
+* elt
+* empty_clob
+* field
+* find_in_set
+* from_unixtime
+* hex
+* length
+* left
+* locate
+* lower
+* month
+* now
+* rand
+* round
+* subdate
+* substring_index
+* totimestamp
+* to_base64
+* to_timestamp
+* trim
+* unix_timestamp
+* user
+* upper
+* version
+* weekday
+* year
+* avg
+* count
+* group_concat
+* max
+* min
+* sum
+
+### Drivers
+
+* MySQL connector JDBC driver
+* MySQL ODBC driver
+* PHP driver
