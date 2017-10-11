@@ -7,3 +7,5 @@ AntsDB is wire compatible with MySQL protocol. Any MySQL front-end application c
 [MySQL Workbench](https://www.mysql.com/products/workbench/) is developed by Oracle. It is the default front-end to manage MySQL database. 
 
 mysql command line : official mysql command line can be used with AntsDB as well. The package can be found in almost every Linux distribution. It is usually called mysql-client
+
+[Squirrel Sql](http://squirrel-sql.sourceforge.net) : another popular JDBC front-end. It's been tested with AntsDB. It is written using Java/Swing. It runs on Windows, Linux and MacOS
