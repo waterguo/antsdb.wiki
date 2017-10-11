@@ -1,1 +1,1 @@
-Welcome to the antsdb wiki!
+[[AntsDB Manual]]
