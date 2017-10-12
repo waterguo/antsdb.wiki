@@ -63,6 +63,8 @@ The following section is the detailed list of MySQL features supported by AntsDB
 * ACID
 * Inner join
 * Outer join
+* JDBC4 compliance
+* SQL92 compliance
 
 ### Functions
 
