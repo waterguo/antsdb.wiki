@@ -16,7 +16,7 @@ Setting up a Hadoop environment can be really painful. This guide will automate 
 
 ### 2. Naming Your Server ###
 
-Make sure you have a domain name for you machine. DO NOT use localhost. If you don't have a domain name or your have a dynamic IP, follow the steps below
+Make sure you have a domain name for you machine. <b>DO NOT</b> use localhost. If you don't have a domain name or your have a dynamic IP, follow the steps below
 
 1. Use command `ip addr` to find out your IP address
 2. Add an entry to `/etc/hosts` with the IP found in step 1 and assign a name 
@@ -32,5 +32,15 @@ Make sure you have a domain name for you machine. DO NOT use localhost. If you d
 2. Download cdh5-hbase-pseudo.yml using command `wget https://raw.githubusercontent.com/waterguo/antsdb/master/tools/hadoop-pseudo/cdh5-hbase-pseudo.yml`
 3. Download cdh5-hue.yml using command `wget https://raw.githubusercontent.com/waterguo/antsdb/master/tools/hadoop-pseudo/cdh5-hue.yml`
 4. Install HDFS using command `ansible-playbook -i localhost, -c local cdh5-hadoop-pseudo.yml`
-5. Install HBase using command
-6. Install Hue using command
+5. Install HBase using command `ansible-playbook -i localhost, -c local cdh5-hbase-pseudo.yml`
+6. Install Hue using command `ansible-playbook -i localhost, -c local cdh5-hue.yml`
+
+### 5. Check the Environment ###
+
+# Hue: http://<domain name>:8888
+# Data Node UI: http://<domain name>:50075
+# Name Node UI: http://<domain name>:50070
+# HBase Master UI: http://<domain name>:60010
+# HBase Region Server UI: http://<domain name>:60030
+# Yarn Resource Manager UI: http://<domain name>:8088
+# Yarn Node Manager UI: http://<domain name>:8042
