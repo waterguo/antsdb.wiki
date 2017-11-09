@@ -37,10 +37,10 @@ Make sure you have a domain name for you machine. <b>DO NOT</b> use localhost. I
 
 ### 5. Check the Environment ###
 
-# Hue: http://<domain name>:8888
-# Data Node UI: http://<domain name>:50075
-# Name Node UI: http://<domain name>:50070
-# HBase Master UI: http://<domain name>:60010
-# HBase Region Server UI: http://<domain name>:60030
-# Yarn Resource Manager UI: http://<domain name>:8088
-# Yarn Node Manager UI: http://<domain name>:8042
+* Hue: http://<domain name>:8888
+* Data Node UI: http://<domain name>:50075
+* Name Node UI: http://<domain name>:50070
+* HBase Master UI: http://<domain name>:60010
+* HBase Region Server UI: http://<domain name>:60030
+* Yarn Resource Manager UI: http://<domain name>:8088
+* Yarn Node Manager UI: http://<domain name>:8042
