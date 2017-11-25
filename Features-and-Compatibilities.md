@@ -7,6 +7,8 @@ AntsDB is wire compatible with MySQL 5.5/5.6. It uses the same network protocol 
 * SonarQube: popular open source code quality control software
 * phpMyAdmin: popular web based management console for MySQL
 * Mediawiki: popular content management software used by Wikipedia
+* mysql command line
+* mysqldump command line
 
 The following section is the detailed list of MySQL features supported by AntsDB
 
@@ -39,6 +41,7 @@ The following section is the detailed list of MySQL features supported by AntsDB
 * SHOW CHARSET
 * SHOW COLLATION
 * SHOW COLUMNS
+* SHOW CREATE TABLE
 * SHOW DATABASES
 * SHOW ENGINES
 * SHOW INDEX
