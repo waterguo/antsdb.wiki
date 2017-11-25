@@ -4,12 +4,16 @@ AntsDB configuration file - `conf.properties` - is located under `conf` folder. 
 
 Below is the list of settings
 
-`fish.port : the port AntsDB is listening on. Default is 3306, same as MySQL`
+**fish.port** : the port AntsDB is listening on. Default is 3306, same as MySQL
 
-`netty.worker.pool.size : size of the thread pool. Default is number of available CPU cores times 2`
+**netty.worker.pool.size** : size of the thread pool. Default is number of available CPU cores times 2
 
-`humpback.storage-engine : can be set to **_hbase_** or left empty. Default is empty, meaning running without HBase`
+**humpback.storage-engine** : can be set to **_hbase_** or left empty. Default is empty, meaning running without HBase
 
-`hbase.zookeeper.quorum : hbase quorum name. Only required if humpback.storage-engine is set to hbase`
+**humpback.hbase-conf** : location of the hbase-site.xml. 
 
-`hbase_compression_codec : compression algorithm used in HBase, can be GZ, LZO, LZ4 or SNAPPY. Default is GZ which is a built-in in HBase. SNAPPY is recommended for the best performance but it requires additional library being installed in HBase installation`
+**hbase.zookeeper.quorum** : hbase quorum name. It is not needed if **humpback.hbase-conf** is set.
+
+**humpback.hbase-system-ns** : HBase namespace used for AntsDB metadata. Default is **ANTSDB**. This setting can be used to setup multiple instances of AntsDB in a single HBase cluster.
+
+**hbase_compression_codec** : compression algorithm used in HBase, can be GZ, LZO, LZ4 or SNAPPY. Default is GZ which is a built-in in HBase. SNAPPY is recommended for the best performance but it requires additional library being installed in HBase installation
