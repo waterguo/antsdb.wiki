@@ -1,0 +1,1 @@
+hbase-relink command line utility is a tool to link an existing AntsDB instance in HBase to a local AntsDB installation. It is used to restore database. Be warned, the utility will remove all data from the local installation. 
