@@ -14,4 +14,8 @@ AntsDB is a low latency, high concurrency virtual SQL layer for HBase. Unlike th
 
 [[Features and Compatibilities]]
 
+[[Backup and Restore]]
+
+[[High Availability]]
+
 [[FAQ]]
