@@ -1,14 +1,14 @@
 AntsDB is wire compatible with MySQL 5.5/5.6. It uses the same network protocol and SQL syntax. Many MySQL applications can run without any changes. Following open source applications have been tested on AntsDB
 
-* DBeaver: popular Java based front-end 
-* Squirrel SQL: popular Java based front-end 
-* MySQL Workbench: official mangement console for MySQL
-* MySQL command line : official command line for MySQL
-* SonarQube: popular open source code quality control software
-* phpMyAdmin: popular web based management console for MySQL
-* Mediawiki: popular content management software used by Wikipedia
-* mysql command line
-* mysqldump command line
+* [DBeaver](http://dbeaver.jkiss.org): popular Java based front-end 
+* [SQuirreL SQL](http://squirrel-sql.sourceforge.net): popular Java based front-end 
+* [MySQL Workbench](https://www.mysql.com/products/workbench/): official mangement console for MySQL
+* [SonarQube](https://www.sonarqube.org): popular open source code quality control software
+* [phpMyAdmin](https://www.phpmyadmin.net): popular web based management console for MySQL
+* [MediaWiki](https://www.mediawiki.org/wiki/MediaWiki): popular content management software used by Wikipedia
+* [mysql](https://dev.mysql.com/doc/refman/5.7/en/mysql.html) command line
+* [mysqldump](https://dev.mysql.com/doc/refman/5.7/en/mysqldump.html) command line
+* [IBM InfoSphere Data Replication](https://www.ibm.com/us-en/marketplace/infosphere-data-replication)
 
 The following section is the detailed list of MySQL features supported by AntsDB
 
