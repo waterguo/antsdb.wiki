@@ -45,6 +45,7 @@ The following section is the detailed list of MySQL features supported by AntsDB
 * SHOW DATABASES
 * SHOW ENGINES
 * SHOW INDEX
+* SHOW PROCESSLIST
 * SHOW TABLE STATUS
 * SHOW TABLES
 * SHOW VARIABLES
