@@ -1,7 +1,7 @@
 AntsDB is wire compatible with MySQL 5.5/5.6. It uses the same network protocol and SQL syntax. Many MySQL applications can run without any changes. Below is a subset of applications that works with AntsDB
 
-* [DBeaver](http://dbeaver.jkiss.org): popular Java based front-end 
-* [SQuirreL SQL](http://squirrel-sql.sourceforge.net): popular Java based front-end 
+* [DBeaver](http://dbeaver.jkiss.org): popular Java based database front-end 
+* [SQuirreL SQL](http://squirrel-sql.sourceforge.net): popular Java based database front-end 
 * [MySQL Workbench](https://www.mysql.com/products/workbench/): official mangement console for MySQL
 * [SonarQube](https://www.sonarqube.org): popular open source code quality control software
 * [phpMyAdmin](https://www.phpmyadmin.net): popular web based management console for MySQL
