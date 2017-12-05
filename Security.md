@@ -1,4 +1,17 @@
-AntsDB can be either configured as a secured service or unsecured service. The unsecured service is suitable for personal development environment where simplicity overweights security. It is the default mode. In a production environment, it is recommended to have security enabled. 
+AntsDB can work in three different security mechanisms.
+
+- Unsecured: user can login with any user name and password. The unsecured service is suitable for personal development environment where simplicity overweights security. It is the default mode. 
+- Native security: user name and password are managed by AntsDB. Only authenticated user can log into the database. This security mode is identical to MySQL Native Authentication. Password is hashed using SHA-1 algorithm. 
+- Kerberos: user name and password are managed by an external Kerberos authentication server under this mode. 
+
+### Native Security
+
+To enable native security in AntsDB, follow the steps below
+
+- run `set permanent global antsdb_auth_plugin = 'mysql_native_password'` to enable native authentication
+- run `create user '<username>' identified by '<password>'` to add user to the system
+- run `drop user '<username>'` to remove user from the system
+- run 'alter user '<username>' identified by '<password>'` to change password
 
 ### Kerberos Authentication
 
