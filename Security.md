@@ -1,4 +1,4 @@
-AntsDB can work in three different security mechanisms.
+AntsDB can work with three different security mechanisms.
 
 - Unsecured: user can login with any user name and password. The unsecured service is suitable for personal development environment where simplicity overweights security. It is the default mode. 
 - Native security: user name and password are managed by AntsDB. Only authenticated user can log into the database. This security mode is identical to MySQL Native Authentication. Password is hashed using SHA-1 algorithm. 
