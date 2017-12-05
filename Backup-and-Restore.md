@@ -14,7 +14,7 @@ Compression can be enabled as well during the backup. Below is an example
 
 To restore the database, follow the example below where test is the name of the database where the dump is going to be restored. Be noted, database must be created before the restore process.
 
-`gzip < dump.sql.gz | mysql -h 127.0.0.1 test
+`gzip < dump.sql.gz | mysql -h 127.0.0.1 test`
 
 ### HBase Backup and Restore
 
