@@ -6,7 +6,7 @@ In order for the replication to work, it requires a metadata table in the slave 
 
 `CREATE DATABASE antsdb;`
 
-`CREATE TABLE antsdb_slave (name varchar(100) NOT NULL PRIMARY KEY,value varchar(300) DEFAULT NULL) ENGINE=InnoDB;`
+`CREATE TABLE antsdb.antsdb_slave (name varchar(100) NOT NULL PRIMARY KEY,value varchar(300) DEFAULT NULL) ENGINE=InnoDB;`
 
 ### Create a dump of the active database
 
