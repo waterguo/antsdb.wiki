@@ -1,1 +1,5 @@
-AntsDB launch script can be found at `bin` folder. Before starting the AntsDB the first time, run **antsdb-check** command to verify the hbase connection. To start AntsDB, just run `antsdb start` and run `antsdb stop` to stop it. If you are using Windows, use `antsdb.bat` instead.
+AntsDB launch script can be found in `bin` folder. Take the following steps to start AntsDB
+
+1. Before starting the AntsDB the first time, run `antsdb-check` command to verify the hbase connection. 
+2. To start AntsDB, `antsdb start`
+3. To stop AntsDB, run `antsdb stop`
