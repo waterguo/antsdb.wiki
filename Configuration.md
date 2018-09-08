@@ -8,7 +8,7 @@ Below is the list of settings
 
 **netty.worker.pool.size** : size of the thread pool. Default is number of available CPU cores times 2
 
-**humpback.storage-engine** : can be set to **_hbase_** or left empty. Default is empty, meaning running without HBase
+**humpback.storage-engine** : default is **_hbase_**
 
 **humpback.hbase-conf** : location of the hbase-site.xml. 
 
